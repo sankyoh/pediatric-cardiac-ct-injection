@@ -1,0 +1,17 @@
+# Keep this file at the root of the public code repository.
+# Ignore everything except the reviewed public files listed below.
+*
+
+!/.gitignore
+!/README.md
+!/README_jpn.md
+!/CODEBOOK.md
+!/CODEBOOK_jpn.md
+!/regress.do
+!/kappa.do
+!/LICENSE
+!/CITATION.cff
+
+# Review any new public file before adding it to this list.
+# This does not inspect file contents or protect manual web uploads,
+# already tracked files, or files added with git add -f.
