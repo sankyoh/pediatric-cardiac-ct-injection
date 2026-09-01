@@ -42,6 +42,12 @@ do "PATH_TO_CODE/kappa.do"
 
 患者単位のデータとデータ整備コードは公開しません。入力データや生成ログを公開ファイルに含めないでください。変数名と仕様表の対応は確認済みですが、変数名変更後のStataでの再実行は行っていません。
 
-ライセンスと引用情報は[LICENSE](LICENSE)と[CITATION.cff](CITATION.cff)に記載しています。
+## 引用
+
+- 特定の版（`v1.0.0`）：[https://doi.org/10.5281/zenodo.22232672](https://doi.org/10.5281/zenodo.22232672)
+- 全バージョン共通：[https://doi.org/10.5281/zenodo.22232671](https://doi.org/10.5281/zenodo.22232671)
+
+ライセンスと引用用メタデータは[LICENSE](LICENSE)と[CITATION.cff](CITATION.cff)に記載しています。
 
 この9ファイルをレポジトリの最上位に配置します。`.gitignore`はブラウザからの手動アップロードや登録済みファイル、ファイル内容の保護には効かないため、公開前に各ファイルを確認してください。
+
