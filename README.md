@@ -42,6 +42,12 @@ The scripts can be run independently. Results are displayed in Stata; `kappa.do`
 
 Patient-level data and data-management code are not included. Keep input data and generated logs out of public uploads. Variable names have been checked against the codebook; the renamed scripts have not been rerun in Stata.
 
-License and citation information are provided in [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff).
+## Citation
+
+- Exact release (`v1.0.0`): [https://doi.org/10.5281/zenodo.22232672](https://doi.org/10.5281/zenodo.22232672)
+- All versions: [https://doi.org/10.5281/zenodo.22232671](https://doi.org/10.5281/zenodo.22232671)
+
+License and citation metadata are provided in [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff).
 
 Place these nine files at the repository root. The `.gitignore` rules do not protect manual web uploads, already tracked files, or file contents; check every file before publishing.
+
