@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata in this file."
 title: "Pediatric cardiac CT analysis code"
 type: software
+version: 1.0.0
+date-released: 2026-09-01
 repository-code: "https://github.com/sankyoh/pediatric-cardiac-ct-injection"
 authors:
   - family-names: "Mitsuhashi"
