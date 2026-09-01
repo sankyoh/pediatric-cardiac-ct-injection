@@ -4,8 +4,10 @@ title: "Pediatric cardiac CT analysis code"
 type: software
 version: 1.0.0
 date-released: 2026-09-01
+doi: "10.5281/zenodo.22232672"
 repository-code: "https://github.com/sankyoh/pediatric-cardiac-ct-injection"
 authors:
   - family-names: "Mitsuhashi"
     given-names: "Toshiharu"
 license: MIT
+
